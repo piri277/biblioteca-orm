@@ -1,0 +1,16 @@
+
+{
+  "name": "biblioteca-orm",
+  "version": "1.0.0",
+  "description": "Sistema de Biblioteca Digital con Sequelize",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node seeders/seed.js"
+  },
+  "dependencies": {
+    "sequelize": "^6.37.3",
+    "sqlite3": "^5.1.7"
+  }
+}
